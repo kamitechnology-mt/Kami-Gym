@@ -1,12 +1,13 @@
 {
-  "versionCode": 17,
+  "versionCode": 18,
   "versionName": "1.0.4",
   "downloadUrl": "https://github.com/kamitechnology-mt/Kami-Gym/releases/download/Aggiornamento/KamiGym.apk",
   "releaseNotes": [
-    "Versione 1.0.4 (Build 17) - Aggiornamento",
-    "Retroattività Immediata dei Carichi sulle Schede Nuove: risolto il problema per cui avviando per la prima volta una scheda nuova (con carichi non ancora impostati / 0 kg) i pesi degli esercizi già svolti in passato non comparivano subito a schermo. Ora KamiGym pre-compila automaticamente sin dal primo avvio i carichi storici distinguendo serie di riscaldamento e serie allenanti, e pre-carica tutte le serie anche aggiungendo un esercizio in Allenamento Libero.",
-    "PR Cliccabile in 'Storico & Progressione' con Auto-Scroll & Scheda Diretta: toccando il banner del Record Personale (PR), se la sessione rientra nell'ultimo allenamento o tra gli ultimi 3 allenamenti sotto si apre automaticamente con scorrimento fluido verso la sessione; se invece è più datata si apre direttamente sotto il PR la scheda completa dell'allenamento in cui è stato stabilito il record.",
-    "Allineamento Barra Progressione con il PR Reale: risolto il disallineamento per cui la barra 'Progressione' mostrava solo l'ultima sessione anche quando eseguita con un carico inferiore al PR assoluto. Ora indica sempre il vero PR come riferimento da battere affiancando il promemoria dell'ultima sessione, ed è toccabile per aprire subito Storico & Progressione.",
-    "Pulizia Menu Opzioni Esercizio: rimossa dal menu a 3 puntini la voce duplicata 'Sostituisci Esercizio', lasciando l'apposita icona rapida esterna già presente accanto al menu."
+    "Versione 1.0.4 (Build 18) - Aggiornamento",
+    "Nuovo Pulsante Pausa Rialzato con Timer Live nella Barra Inferiore: rimossi i pulsanti scomodi in alto a destra durante l'allenamento. Avviando una sessione, il tasto centrale della barra inferiore diventa un grande pulsante circolare luminoso con icona Pausa, anello di avanzamento serie, cronometro live sottostante e supporto completo a tutti i temi e alla modalità Capsula Neon.",
+    "Pop-up Centrale 'Gestisci Allenamento' Anti-Tocco Accidentale: toccando il pulsante centrale in sessione si apre a centro schermo il pannello rapido (protetto da chiusure involontarie cliccando fuori) per Completare l'allenamento con riepilogo finale e salvataggio modifiche oppure Annullarlo.",
+    "Nuovo Pulsante Grande 'Aggiungi Esercizio' a Fine Scheda: inserito subito sotto l'ultimo esercizio un pulsante ampio e immediato per aggiungere nuovi esercizi, sia nelle schede sia in Allenamento Libero.",
+    "Striscia Pallini Esercizi a Filo sotto l'Intestazione Durante lo Scroll: scorrendo verso il basso nella scheda, i pallini numerati restano sempre visibili a filo sotto la barra superiore con tracciamento in tempo reale dell'esercizio visibile e salto rapido preciso.",
+    "Menu Esercizio (3 Puntini) Ingrandito ed Ergonomico: aumentate le dimensioni dei pulsanti rapidi sull'esercizio e rese più grandi, leggibili e distanziate tutte le voci del menu a comparsa per un utilizzo comodo con una sola mano."
   ]
 }
