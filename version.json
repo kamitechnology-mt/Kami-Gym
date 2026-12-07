@@ -1,13 +1,12 @@
 {
-  "versionCode": 18,
+  "versionCode": 19,
   "versionName": "1.0.4",
   "downloadUrl": "https://github.com/kamitechnology-mt/Kami-Gym/releases/download/Aggiornamento/KamiGym.apk",
   "releaseNotes": [
-    "Versione 1.0.4 (Build 18) - Aggiornamento",
-    "Nuovo Pulsante Pausa Rialzato con Timer Live nella Barra Inferiore: rimossi i pulsanti scomodi in alto a destra durante l'allenamento. Avviando una sessione, il tasto centrale della barra inferiore diventa un grande pulsante circolare luminoso con icona Pausa, anello di avanzamento serie, cronometro live sottostante e supporto completo a tutti i temi e alla modalità Capsula Neon.",
-    "Pop-up Centrale 'Gestisci Allenamento' Anti-Tocco Accidentale: toccando il pulsante centrale in sessione si apre a centro schermo il pannello rapido (protetto da chiusure involontarie cliccando fuori) per Completare l'allenamento con riepilogo finale e salvataggio modifiche oppure Annullarlo.",
-    "Nuovo Pulsante Grande 'Aggiungi Esercizio' a Fine Scheda: inserito subito sotto l'ultimo esercizio un pulsante ampio e immediato per aggiungere nuovi esercizi, sia nelle schede sia in Allenamento Libero.",
-    "Striscia Pallini Esercizi a Filo sotto l'Intestazione Durante lo Scroll: scorrendo verso il basso nella scheda, i pallini numerati restano sempre visibili a filo sotto la barra superiore con tracciamento in tempo reale dell'esercizio visibile e salto rapido preciso.",
-    "Menu Esercizio (3 Puntini) Ingrandito ed Ergonomico: aumentate le dimensioni dei pulsanti rapidi sull'esercizio e rese più grandi, leggibili e distanziate tutte le voci del menu a comparsa per un utilizzo comodo con una sola mano."
+    "Versione 1.0.4 (Build 19) - Aggiornamento",
+    "Nuovo Sblocco Biometrico con Impronta o Viso (100% Offline): proteggi il tuo profilo KamiGym, le tue schede e lo storico allenamenti con impronta digitale, riconoscimento viso o PIN dispositivo (anche su PC con Windows Hello / Touch ID). Gestibile in qualsiasi momento da Impostazioni > Sblocco Biometrico & Privacy con modalità 'Solo all'avvio' oppure 'Avvio e rientro'.",
+    "Sincronizzazione Cloud Istantanea e Bidirezionale Telefono / PC: introdotta la coda persistente locale Firestore, l'upload atomico immediato al completamento dell'allenamento e al salvataggio delle schede, il riallineamento automatico al ritorno in primo piano e l'unione intelligente multi-dispositivo per vedere subito allenamenti e schede tra smartphone e PC.",
+    "Fix Ripetizioni SX / DX nella Notifica Live (Peso Singolo): corretta la formattazione delle serie unilaterali con ripetizioni diverse tra lato sinistro e destro nella notifica in tempo reale, ora mostrate chiaramente separate (es. 8×10 / 12) anche completando la serie direttamente dalla notifica.",
+    "Aggiornamento Catalogo Esercizi (Pectoral Machine): rinominato l'esercizio 'Aperture da seduto alla macchina' in 'Pectoral Machine' con allineamento automatico delle schede esistenti e conservazione completa di Personal Record e storico."
   ]
 }
