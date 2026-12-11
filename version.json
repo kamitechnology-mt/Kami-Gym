@@ -1,12 +1,11 @@
 {
-  "versionCode": 19,
+  "versionCode": 20,
   "versionName": "1.0.4",
   "downloadUrl": "https://github.com/kamitechnology-mt/Kami-Gym/releases/download/Aggiornamento/KamiGym.apk",
   "releaseNotes": [
-    "Versione 1.0.4 (Build 19) - Aggiornamento",
-    "Nuovo Sblocco Biometrico con Impronta o Viso (100% Offline): proteggi il tuo profilo KamiGym, le tue schede e lo storico allenamenti con impronta digitale, riconoscimento viso o PIN dispositivo (anche su PC con Windows Hello / Touch ID). Gestibile in qualsiasi momento da Impostazioni > Sblocco Biometrico & Privacy con modalità 'Solo all'avvio' oppure 'Avvio e rientro'.",
-    "Sincronizzazione Cloud Istantanea e Bidirezionale Telefono / PC: introdotta la coda persistente locale Firestore, l'upload atomico immediato al completamento dell'allenamento e al salvataggio delle schede, il riallineamento automatico al ritorno in primo piano e l'unione intelligente multi-dispositivo per vedere subito allenamenti e schede tra smartphone e PC.",
-    "Fix Ripetizioni SX / DX nella Notifica Live (Peso Singolo): corretta la formattazione delle serie unilaterali con ripetizioni diverse tra lato sinistro e destro nella notifica in tempo reale, ora mostrate chiaramente separate (es. 8×10 / 12) anche completando la serie direttamente dalla notifica.",
-    "Aggiornamento Catalogo Esercizi (Pectoral Machine): rinominato l'esercizio 'Aperture da seduto alla macchina' in 'Pectoral Machine' con allineamento automatico delle schede esistenti e conservazione completa di Personal Record e storico."
+    "Versione 1.0.4 (Build 20) - Aggiornamento",
+    "Sincronizzazione Cloud Android in Background (WorkManager Nativo): se chiudi o termini subito l'app dopo un allenamento o una modifica alle schede (anche offline), Android invia comunque i dati su Firestore in background così da trovarli subito sul PC senza dover riaprire l'app sul telefono.",
+    "Fast-Path Upload & Flush alla Chiusura: aggiunto timeout anti-blocco sulle connessioni Firestore inattive dopo sessioni lunghe, flush sincrono keepalive alla chiusura su Web/PC e riconciliazione automatica dei salvataggi in background al riavvio.",
+    "Conferma 'Fatto' Sync-Aware: il riepilogo finale attende brevemente la conferma Cloud con indicatore di caricamento dedicato e toast sullo stato della sincronizzazione."
   ]
 }
