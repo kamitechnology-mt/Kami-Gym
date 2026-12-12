@@ -1,11 +1,11 @@
 {
-  "versionCode": 20,
-  "versionName": "1.0.4",
+  "versionCode": 21,
+  "versionName": "1.0.5",
   "downloadUrl": "https://github.com/kamitechnology-mt/Kami-Gym/releases/download/Aggiornamento/KamiGym.apk",
   "releaseNotes": [
-    "Versione 1.0.4 (Build 20) - Aggiornamento",
-    "Sincronizzazione Cloud Android in Background (WorkManager Nativo): se chiudi o termini subito l'app dopo un allenamento o una modifica alle schede (anche offline), Android invia comunque i dati su Firestore in background così da trovarli subito sul PC senza dover riaprire l'app sul telefono.",
-    "Fast-Path Upload & Flush alla Chiusura: aggiunto timeout anti-blocco sulle connessioni Firestore inattive dopo sessioni lunghe, flush sincrono keepalive alla chiusura su Web/PC e riconciliazione automatica dei salvataggi in background al riavvio.",
-    "Conferma 'Fatto' Sync-Aware: il riepilogo finale attende brevemente la conferma Cloud con indicatore di caricamento dedicato e toast sullo stato della sincronizzazione."
+    "Versione 1.0.5 (Build 21) - Aggiornamento",
+    "Precompilazione Automatica dal Massimale (PR): all'avvio della scheda, aggiungendo o sostituendo un esercizio, le serie allenanti si precompilano automaticamente con il peso del tuo Record Personale (lasciando invariati riscaldamenti e dropset), con lookup PR unificato su tutto il catalogo.",
+    "Menu Opzioni Esercizio (3 Puntini) Sempre in Primo Piano: il menu contestuale viene ora renderizzato in overlay dedicato sopra le schede con posizionamento intelligente dentro la schermata, risolvendo il taglio grafico dietro gli esercizi successivi.",
+    "Fix Storico & Progressione (Sessione PR e Layout): toccando il banner PR si espande e si raggiunge automaticamente la sessione del record a qualunque posizione nello storico, risolvendo anche il clipping verticale dei pannelli espansi."
   ]
 }
