@@ -1,11 +1,11 @@
 {
-  "versionCode": 21,
+  "versionCode": 22,
   "versionName": "1.0.5",
   "downloadUrl": "https://github.com/kamitechnology-mt/Kami-Gym/releases/download/Aggiornamento/KamiGym.apk",
   "releaseNotes": [
-    "Versione 1.0.5 (Build 21) - Aggiornamento",
-    "Precompilazione Automatica dal Massimale (PR): all'avvio della scheda, aggiungendo o sostituendo un esercizio, le serie allenanti si precompilano automaticamente con il peso del tuo Record Personale (lasciando invariati riscaldamenti e dropset), con lookup PR unificato su tutto il catalogo.",
-    "Menu Opzioni Esercizio (3 Puntini) Sempre in Primo Piano: il menu contestuale viene ora renderizzato in overlay dedicato sopra le schede con posizionamento intelligente dentro la schermata, risolvendo il taglio grafico dietro gli esercizi successivi.",
-    "Fix Storico & Progressione (Sessione PR e Layout): toccando il banner PR si espande e si raggiunge automaticamente la sessione del record a qualunque posizione nello storico, risolvendo anche il clipping verticale dei pannelli espansi."
+    "Versione 1.0.5 (Build 22) - Aggiornamento",
+    "Colonna Riferimento TOP / PREC & Rettangoli Ottimizzati (Opzionale): attivabile da Impostazioni > Tweaks > Tabella Serie & Simboli Reps (spenta di default). Mostra tra SET e PESO il riferimento set per set della migliore prestazione assoluta (TOP) o dell'ultima sessione (PREC), commutabile anche durante l'allenamento con caselle compatte, campi vuoti con placeholder e copia/spunta rapida in 1 tap.",
+    "Simboli Speciali nelle Ripetizioni (+, /, ,) Configurabili: abilita tutti o singolarmente i simboli + (es. 8+2), / (es. 8/6) e , (es. 8,5) e personalizza per ciascuno la regola di calcolo per Volume e PR/1RM con anteprima in tempo reale.",
+    "Filtro Distretto Muscolare nella Cronologia Allenamenti: nuovo pulsante filtro in Storico Allenamenti per scegliere un gruppo muscolare (es. Petto) e scorrere esclusivamente tra le settimane e i giorni in cui hai allenato quel distretto, saltando tutte le settimane vuote."
   ]
 }
